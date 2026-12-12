@@ -1,0 +1,6 @@
+﻿com.transsion.tranengine	Framework
+com.hoffnung	Framework
+com.transsion.batterylab	Framework
+com.transsion.phoenix	Framework
+com.transsion.systemupdate	Framework
+com.transsion.tabe	Framework
