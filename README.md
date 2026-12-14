@@ -45,6 +45,11 @@ has scheduled alarms, and OTA was disabled so updates do not silently restore th
 5. **Launcher replacement is not possible without root** on this ROM — the stock
    itel launcher is hardcoded as Home.
 6. **microG cannot be installed over the stock GMS signature** without root.
+7. **Transsion `Griffin/ComponentManager` drops `SMS_DELIVER` to third-party
+   apps** on this ROM. A user-installed SMS replacement can be default and fully
+   permissioned and still never receive a code. On a rooted device the fix is to
+   promote it to a system app; see
+   [docs/07-comms-recovery.md](docs/07-comms-recovery.md).
 
 See [docs/05-failure-cases.md](docs/05-failure-cases.md) for the two boot failures
 this playbook was built around.
@@ -91,6 +96,7 @@ docs/
   04-debloat-method.md             uninstall vs disable, batching, verification
   05-failure-cases.md              Rescue Party and boot-loop postmortems
   06-verify-and-rollback.md        commands to prove state and undo changes
+  07-comms-recovery.md             dialer and SMS delivery after wipe/root/debloat
 scripts/
   debloat.ps1                      generic preflight/audit/snapshot/uninstall/disable/verify
 data/
