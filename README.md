@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/floating-logos.svg?v=2" alt="Floating itel, Android and broom icons" width="720">
+  <img src="assets/floating-logos-v3.svg" alt="Floating itel, Android and broom icons" width="720">
 </p>
 
 <h1 align="center">itel A665L / A70 Advanced Debloat Playbook</h1>
@@ -111,7 +111,8 @@ data/
   targets-safe.txt                 100 vetted package names (88 present after wipe)
   targets-framework-disable.txt    framework packages: disable only
 assets/
-  floating-logos.svg               animated three-icon banner
+  floating-logos-v3.svg            animated three-icon banner, current
+  floating-logos.svg               previous banner build
   itel-logo.svg                    itel wordmark cutout
   android-logo.svg                 AOSP robot cutout
   debloat-icon.svg                 Font Awesome broom cutout, cyan
