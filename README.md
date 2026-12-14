@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/floating-logos.svg" alt="Floating itel, Android and clean-sweep icons" width="720">
+  <img src="assets/floating-logos.svg?v=2" alt="Floating itel, Android and broom icons" width="720">
 </p>
 
 <h1 align="center">itel A665L / A70 Advanced Debloat Playbook</h1>
