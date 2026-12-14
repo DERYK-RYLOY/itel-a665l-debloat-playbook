@@ -114,7 +114,7 @@ assets/
   floating-logos.svg               animated three-icon banner
   itel-logo.svg                    itel wordmark cutout
   android-logo.svg                 AOSP robot cutout
-  debloat-icon.svg                 original clean-sweep cutout
+  debloat-icon.svg                 Font Awesome broom cutout, cyan
   logo.svg                         legacy square logo
 LICENSE                            MIT
 ```
@@ -131,8 +131,8 @@ registration for ADB on Windows.
 
 The banner uses the same three-cutout floating layout as the root playbook: the
 itel 2023 logo (itel Mobile, public-domain text logo via Wikimedia Commons), the
-AOSP Android robot (Wikimedia Commons), and an original cyan/magenta clean-sweep
-cutout drawn for this repository. `assets/logo.svg` is the older square mark kept
+AOSP Android robot (Wikimedia Commons), and the Font Awesome Free solid **broom**
+icon (CC BY 4.0, recolored cyan). `assets/logo.svg` is the older square mark kept
 for reference. Android and itel are trademarks of their respective owners; this
 project is not affiliated with either.
 
