@@ -1,14 +1,22 @@
-# itel A665L / A70 Advanced Debloat Playbook
-
 <p align="center">
-  <img src="assets/logo.svg" width="180" alt="Playbook logo">
+  <img src="assets/floating-logos.svg" alt="Floating itel, Android and clean-sweep icons" width="720">
 </p>
 
-A step-by-step, evidence-based playbook for deeply debloating a locked, non-rooted
-itel A665L / A70 (Unisoc T603, Android 13) using ADB only. The method generalizes to
-other locked Unisoc/Transsion devices with package names adjusted to the target.
+<h1 align="center">itel A665L / A70 Advanced Debloat Playbook</h1>
 
-**No root. No bootloader unlock. No flashing. No wipe of `/system`.**
+<p align="center">
+  <strong>A step-by-step, evidence-based playbook for deeply debloating a locked, non-rooted itel A665L / A70 using ADB only. The method generalizes to other locked Unisoc/Transsion devices with package names adjusted to the target.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/device-itel%20A665L%20(A70)-FF073C?style=for-the-badge" alt="Device">
+  <img src="https://img.shields.io/badge/chipset-Unisoc%20T603-8A2BE2?style=for-the-badge" alt="Chipset">
+  <img src="https://img.shields.io/badge/android-13-3DDC84?style=for-the-badge" alt="Android">
+  <img src="https://img.shields.io/badge/method-ADB%20only-22D3EE?style=for-the-badge" alt="Method">
+  <img src="https://img.shields.io/badge/status-verified%20state-brightgreen?style=for-the-badge" alt="Verified">
+</p>
+
+<p align="center"><strong>No root. No bootloader unlock. No flashing. No wipe of <code>/system</code>.</strong></p>
 
 ---
 
@@ -103,7 +111,11 @@ data/
   targets-safe.txt                 100 vetted package names (88 present after wipe)
   targets-framework-disable.txt    framework packages: disable only
 assets/
-  logo.svg                         repository logo
+  floating-logos.svg               animated three-icon banner
+  itel-logo.svg                    itel wordmark cutout
+  android-logo.svg                 AOSP robot cutout
+  debloat-icon.svg                 original clean-sweep cutout
+  logo.svg                         legacy square logo
 LICENSE                            MIT
 ```
 
@@ -117,9 +129,12 @@ Package classifications were cross-checked against the
 The Windows ADB GUID fix comes from documented guidance on device-interface GUID
 registration for ADB on Windows.
 
-Logo is an original stylized combination of an Android robot and the itel wordmark,
-recolored for this repository's dark/cyan/magenta theme. Android and itel are trademarks
-of their respective owners; this project is not affiliated with either.
+The banner uses the same three-cutout floating layout as the root playbook: the
+itel 2023 logo (itel Mobile, public-domain text logo via Wikimedia Commons), the
+AOSP Android robot (Wikimedia Commons), and an original cyan/magenta clean-sweep
+cutout drawn for this repository. `assets/logo.svg` is the older square mark kept
+for reference. Android and itel are trademarks of their respective owners; this
+project is not affiliated with either.
 
 ## License
 
